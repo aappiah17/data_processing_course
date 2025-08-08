@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Processing, AI, and Projections for Strategic Information</title>
+    <!-- Use the Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e0f2fe; /* Light blue background */
+        }
+        /* Custom CSS for hover effect on table rows */
+        .table-row-hover:hover {
+            background-color: #f0f9ff; /* Even lighter blue on hover */
+            transition: background-color 0.2s ease-in-out;
+        }
+        /* Custom CSS for smooth scroll to anchor links */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Fade-in animation for sections */
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Fixed Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="container mx-auto max-w-5xl px-6 md:px-12 lg:px-16 flex items-center justify-between h-16">
+            <span class="text-lg font-bold text-gray-900">Course Navigation</span>
+            <div class="flex space-x-4">
+                <a href="#overview" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Overview</a>
+                <a href="#schedule" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Schedule</a>
+                <a href="#assignments" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Assignments</a>
+                <a href="#resources" class="text-gray-600 hover:text-blue-700 font-medium transition-colors">Resources</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container - Adjusted padding for fixed nav bar -->
+    <div class="container mx-auto p-6 md:p-12 lg:p-16 max-w-5xl mt-20">
+
+        <!-- Header Section -->
+        <header class="text-center mb-12 bg-white rounded-xl shadow-lg p-8 fade-in">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-blue-900 mb-2">
+                Data Processing, AI, and Projections for Strategic Information
+            </h1>
+            <h2 class="text-xl sm:text-2xl text-gray-600 font-medium">
+                Fall 2025 | Professor [Instructor Name]
+            </h2>
+        </header>
+
+        <!-- Course Overview Section -->
+        <section id="overview" class="bg-white rounded-xl shadow-lg p-8 mb-12 fade-in">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-blue-900 mb-4 border-b-2 pb-2 border-blue-200">
+                Course Overview
+            </h3>
+            <p class="text-lg leading-relaxed text-gray-700">
+                This course is targeted at early to mid-career professionals looking to transition into data-centric roles or augment their data skill sets. It prepares these professionals to transform raw data into insights and predict future outcomes utilizing artificial intelligence. Students will develop technical competencies to apply basic predictive modeling techniques such as regression and classification on real-world data. The course relies on open-source resources, including Python and publicly available datasets.
+            </p>
+        </section>
+
+        <!-- Weekly Schedule Section -->
+        <section id="schedule" class="bg-white rounded-xl shadow-lg p-8 mb-12 fade-in">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-blue-900 mb-6 border-b-2 pb-2 border-blue-200">
+                Weekly Schedule
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">
+                                Week
+                            </th>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">
+                                Topic
+                            </th>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">
+                                Materials
+                            </th>
+                            <th scope="col" class="px-4 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">
+                                Assessment
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr class="table-row-hover">
+                            <td class="px-4 py-4 whitespace-nowrap text-sm font-medium text-gray-900">1</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Data Foundations and Python Basics</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Slide deck, Resource list, Video: real world applications of data analytics and AI, Jupyter notebook with example scripts, Link to datasets</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Posting of key takeaways on Slack, Posting of lab notebooks on GitHub</td>
+                        </tr>
+                        <tr class="table-row-hover">
+                            <td class="px-4 py-4 whitespace-nowrap text-sm font-medium text-gray-900">2</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Data Processing with Python and Visualization with Tableau</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Slide decks, Resource list, Video: Tableau overview, Jupyter notebooks, Sample Tableau workbook, Link to datasets</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Posting of key takeaways on Slack, Posting of lab notebooks on GitHub</td>
+                        </tr>
+                        <tr class="table-row-hover">
+                            <td class="px-4 py-4 whitespace-nowrap text-sm font-medium text-gray-900">3</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Fundamentals of AI and Predictive Analytics</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Slide decks, Resource list, Video: Supervised v unsupervised learning, Jupyter notebook with example scripts, Link to datasets</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Posting of key takeaways on Slack, Posting of lab notebooks on GitHub</td>
+                        </tr>
+                        <tr class="table-row-hover">
+                            <td class="px-4 py-4 whitespace-nowrap text-sm font-medium text-gray-900">4</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Additional Topics in Supervised Learning and Introduction to Unsupervised Learning</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Slide deck, Resource list, Video: Applications of unsupervised learning in real-world, Jupyter notebook with example scripts, Link to datasets</td>
+                            <td class="px-4 py-4 text-sm text-gray-700">Posting of key takeaways on Slack, Posting of lab notebooks on GitHub, Finalization of portfolio</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Assignments Section -->
+        <section id="assignments" class="bg-white rounded-xl shadow-lg p-8 mb-12 fade-in">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-blue-900 mb-6 border-b-2 pb-2 border-blue-200">
+                Assignments & Grading
+            </h3>
+            <ul class="divide-y divide-gray-200">
+                <li class="py-4">
+                    <h4 class="text-xl font-medium text-gray-900">Weekly Class Attendance and Participation</h4>
+                    <p class="text-gray-700 mt-2">Designed for self-assessment and reinforcement of conceptual understanding. Students will post key takeaways on a class forum.</p>
+                </li>
+                <li class="py-4">
+                    <h4 class="text-xl font-medium text-gray-900">Weekly Lab Submissions</h4>
+                    <p class="text-gray-700 mt-2">Practical application of learned skills through submission of Python notebooks and Tableau workbooks. The instructor will review and provide general feedback. Posting of lab notebooks on GitHub is required.</p>
+                </li>
+                <li class="py-4">
+                    <h4 class="text-xl font-medium text-gray-900">Final Portfolio</h4>
+                    <p class="text-gray-700 mt-2">Finalization of the course, with a portfolio demonstrating the skills learned through the publication of all work on GitHub.</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="bg-white rounded-xl shadow-lg p-8 mb-12 fade-in">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-blue-900 mb-6 border-b-2 pb-2 border-blue-200">
+                Course Resources
+            </h3>
+            <ul class="space-y-4 text-lg text-gray-700">
+                <li><span class="font-bold">Python & Notebooks:</span> This course relies on open-source resources, including Python for hands-on labs.</li>
+                <li><span class="font-bold">Data Visualization:</span> We will use Tableau to create effective and insightful data visualizations and dashboards.</li>
+                <li><span class="font-bold">Datasets:</span> We will be using publicly available datasets from government open data portals and Kaggle.</li>
+                <li><span class="font-bold">Collaboration:</span> Lab notebooks will be posted and finalized on GitHub, which will serve as your portfolio.</li>
+                <li><span class="font-bold">Announcements:</span> Key takeaways and discussions will be posted on the class Slack channel.</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-12 text-sm">
+            &copy; 2025 [Instructor Name]. All rights reserved.
+        </footer>
+    </div>
+    
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-blue-700 text-white p-3 rounded-full shadow-lg hover:bg-blue-800 transition-colors hidden" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </button>
+
+    <script>
+        // JavaScript for the back-to-top button functionality
+        const backToTopButton = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 200) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
